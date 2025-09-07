@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "energy_monitor",
+    "slug": "energy_monitor",
+    "version": "1.0.0",
+    "plugins": [
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "513114e1-dde8-46bc-8f44-3737443fd69c"
+      }
+    }
+  }
+}
